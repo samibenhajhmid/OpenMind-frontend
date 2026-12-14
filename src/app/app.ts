@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { ChatComponent } from './components/chat/chat.component';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.scss',
-  templateUrl: './app.html',
+  standalone: true,
+  imports: [ChatComponent],
+  template: '<app-chat />',
 })
-export class App {
-  protected readonly title = signal('openmind-frontend');
-}
+export class AppComponent {}
